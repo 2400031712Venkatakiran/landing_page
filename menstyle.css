@@ -1,0 +1,45 @@
+
+.navi{
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+   
+
+}
+.list{
+    list-style-type: none;
+    display:flex;
+    
+    align-items:center;
+    justify-content: space-between;
+    list-style-type: none;
+
+    
+}
+.navi h1{
+   font-size:33px; 
+}
+
+.list li a{
+    padding-left:3.3em;
+    text-decoration: none;
+    font-size:26px;
+    color:black;
+}
+
+.list li a:hover{
+    font-size: 30px;
+}
+.listls{
+    display:flex;
+    justify-content:space-between;
+    list-style-type:none;
+    margin-right:40px;
+}
+
+
+
+
+
+
+
